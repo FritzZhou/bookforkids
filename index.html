@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids Book Library</title>
+<link rel="icon" type="image/png" href="favicon.jpg">
+
+<style>
+
+html, body {
+    scroll-behavior: smooth;
+}
+body{
+ margin:0;
+  font-family: 'Georgia', serif;
+  background:#F9F7E8;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:#6EC1A6;
+color:white;
+}
+
+nav h2{
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-size:1.2rem;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:#E8F5E9;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+color:#2E7D32;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+}
+
+.section{
+padding:40px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:30px;
+color:#6EC1A6;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+gap:20px;
+}
+
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card a{
+display:block;
+padding:15px;
+text-decoration:none;
+color:#5A4FCF;
+font-weight:bold;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#6EC1A6;
+color:white;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+    <nav>
+<h2>📚 Kids Library</h2>
+<div>
+<a href="#">Home</a>
+<a href="#stories">Stories</a>
+<a href="#poems">Poems</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Welcome to Kids Book Website</h1>
+<p>Explore fun stories and poems that teach lessons and spark imagination.</p>
+<h5>by: Fritz Vohn M. Dayday</h5>
+</div>
+
+<div class="section" id="stories">
+<h2>Stories</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="hare-mocking-the-tortoise.jpg">
+<a href="tortoise.html">The Tortoise and the Hare</a>
+</div>
+
+<div class="card">
+<img src="littlepigs.jpg">
+<a href="pigs.html">The Three Little Pigs</a>
+</div>
+
+<div class="card">
+<img src="The-Ugly-Duckling-Story.png">
+<a href="duckling.html">The Ugly Duckling</a>
+</div>
+
+<div class="card">
+<img src="goldilocks.webp">
+<a href="goldilocks.html">Goldilocks and the Three Bears</a>
+</div>
+
+<div class="card">
+<img src="gingerbread.webp">
+<a href="gingerbread.html">The Gingerbread Man</a>
+</div>
+
+</div>
+</div>
+
+<div class="section" id="poems">
+<h2>Poems</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="moon.webp">
+<a href="moon.html">The Moon</a>
+</div>
+
+<div class="card">
+<img src="snow.jpg">
+<a href="poem2.html">Snow Day</a>
+</div>
+
+
+</div>
+</div>
+
+<footer>
+    <p>Enjoy reading every books and pages!</p>
+</footer>
+
+</body>
+<script src="index.js"></script>
+</html>
